@@ -693,7 +693,7 @@ ui <- fluidPage(
         "in Shiny), do Laboratório de Ecologia de Invertebrados Bentônicos",
         HTML("(<a href='https://www.instagram.com/bentosfurg/' target='_blank'>@bentosfurg</a>).")),
       p("A chave foi inspirada no pacote", tags$i("monographaR"), "(Reginato 2016)."),
-      p("A matriz original contém", n_tax, "táxons e", n_car, "caracteres."),
+      p("A", actionLink("ir_matriz", "matriz"), "original contém", n_tax, "táxons e", n_car, "caracteres."),
       p("O glossário foi compilado da literatura listada na aba",
         HTML(paste0(as.character(actionLink("ir_referencias", "Referências")), ".")),  # ponto colado ao link
         "As figuras podem vir de artigos de acesso aberto (licença CC BY 4.0),",
@@ -757,6 +757,11 @@ server <- function(input, output, session) {
   # Link "Referências" do texto da aba Sobre: muda para a aba Referências.
   observeEvent(input$ir_referencias, {
     updateTabsetPanel(session, "abas", selected = "Referências")
+  })
+
+  # Link "matriz" do texto da aba Sobre: muda para a aba Matriz.
+  observeEvent(input$ir_matriz, {
+    updateTabsetPanel(session, "abas", selected = "Matriz")
   })
 
   # Link para a página do táxon no WoRMS (World Register of Marine
