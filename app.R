@@ -692,7 +692,9 @@ ui <- fluidPage(
         "como parte do projeto PolyTIIKS (Polychaeta Taxonomic Interactive Identification Keys",
         "in Shiny), do Laboratório de Ecologia de Invertebrados Bentônicos",
         HTML("(<a href='https://www.instagram.com/bentosfurg/' target='_blank'>@bentosfurg</a>).")),
-      p("A chave foi inspirada no pacote", tags$i("monographaR"), "(Reginato 2016)."),
+      p("A chave foi inspirada no pacote",
+        tags$a(href = "https://CRAN.R-project.org/package=monographaR", target = "_blank", tags$i("monographaR")),
+        "(Reginato 2016)."),
       p("A", actionLink("ir_matriz", "matriz"), "original contém", n_tax, "táxons e", n_car, "caracteres."),
       p("O glossário foi compilado da literatura listada na aba",
         HTML(paste0(as.character(actionLink("ir_referencias", "Referências")), ".")),  # ponto colado ao link
