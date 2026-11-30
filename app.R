@@ -766,6 +766,21 @@ server <- function(input, output, session) {
     updateTabsetPanel(session, "abas", selected = "Matriz")
   })
 
+  # Link direto para uma aba pelo endereço do app, por exemplo
+  # .../?aba=Matriz ou .../?aba=glossario. Aceita o nome da aba com ou
+  # sem acentos e maiúsculas; "chave-linear" vale como "Chave linear".
+  observeEvent(session$clientData$url_search, {
+    q <- parseQueryString(session$clientData$url_search)
+    if (!is.null(q$aba)) {
+      nomes_abas <- c("Chave interativa", "Chave linear", "Táxons", "Glossário",
+                      "Referências", "Matriz", "Prompts", "Sobre")
+      simplificar <- function(x) chartr("áéíóúâêôãõç", "aeiouaeoaoc",
+                                        tolower(gsub("[-_+]", " ", x)))
+      i <- match(simplificar(q$aba), simplificar(nomes_abas))
+      if (!is.na(i)) updateTabsetPanel(session, "abas", selected = nomes_abas[i])
+    }
+  }, once = TRUE)
+
   # Link para a página do táxon no WoRMS (World Register of Marine
   # Species); abre em outra janela do navegador.
   output$link_worms <- renderUI({
