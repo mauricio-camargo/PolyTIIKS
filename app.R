@@ -293,6 +293,7 @@ referencias <- data.frame(texto = c(
   "Orensanz, J.M. (1990). The eunicemorph polychaete annelids from Antarctic and Subantarctic seas. Antarctic Research Series 52: 1-183.",
   "Oug, E. (2003). Lumbrineridae from north east Atlantic waters. NMBAQC.",
   "Oug, E. (2012). Guide to identification of Lumbrineridae (Polychaeta) in north east Atlantic waters, versão 3.2. NMBAQC 2010 taxonomic workshop, Dove Marine Laboratory, 31 p.",
+  "Purschke, G., Böggemann, M. & Westheide, W. (eds.) (2022). Handbook of Zoology. Annelida, vol. 4: Pleistoannelida, Errantia II. De Gruyter, Berlin, XI + 487 p.",
   "Scamparle Teodoro, N.M., Steiner, T.M. & Amaral, A.C.Z. (2023). A new species of Lumbrineriopsis (Annelida, Eunicida, Lumbrineridae) from southeastern Brazil. ZooKeys 1174: 175-189.",
   "Zanol, J., Carrera-Parra, L.F., Steiner, T.M., Amaral, A.C.Z., Wiklund, H., Ravara, A. & Budaeva, N. (2021). The current state of Eunicida (Annelida) systematics and biodiversity. Diversity 13(2): 74."
 ), pdf = c(
@@ -307,6 +308,7 @@ referencias <- data.frame(texto = c(
   "https://doi.org/10.1029/AR052p0001",
   "https://nmbaqcs.org/media/wl5igasw/oug-2003-lumbrineridae-from-north-east-atlantic-waters.pdf",
   "https://nmbaqcs.org/media/ucjbgxs0/oug2012_lumbrineridae_p.pdf",
+  "https://doi.org/10.1515/9783110647167",
   "https://zookeys.pensoft.net/article/101059/download/pdf/",
   "https://www.mdpi.com/1424-2818/13/2/74/pdf"
 ), stringsAsFactors = FALSE)
@@ -316,14 +318,16 @@ referencias$rotulo <- "[PDF]"
 referencias$rotulo[6] <- "[USC Digital Library]"
 referencias$rotulo[7] <- "[PDF em 4 partes, Smithsonian]"
 referencias$rotulo[9] <- "[DOI, acesso restrito]"
+referencias$rotulo[12] <- "[DOI, acesso restrito]"
 # Chave de cada referência (usada nos textos das fichas: {CL1995a}) e a
 # citação curta que aparece no link.
 referencias$chave <- c("BB2022", "CL1995a", "CL1995b", "CP2001", "CP2006", "H1965",
-                       "HF1971", "N2023", "O1990", "O2003", "O2012", "ST2023", "Z2021")
+                       "HF1971", "N2023", "O1990", "O2003", "O2012", "P2022", "ST2023",
+                       "Z2021")
 referencias$cita  <- c("Borisova & Budaeva 2022", "Camargo & Lana 1995a",
                        "Camargo & Lana 1995b", "Carrera-Parra 2001", "Carrera-Parra 2006",
                        "Hartman 1965", "Hartman & Fauchald 1971", "Neal et al. 2023",
-                       "Orensanz 1990", "Oug 2003", "Oug 2012",
+                       "Orensanz 1990", "Oug 2003", "Oug 2012", "Purschke et al. 2022",
                        "Scamparle Teodoro et al. 2023", "Zanol et al. 2021")
 
 # Texto das fichas: além de *Nome* em itálico, as citações entre chaves
@@ -466,9 +470,10 @@ notas_chave <- data.frame(titulo = c(
   paste("O material local só foi identificado até gênero. Os caracteres do dístico 12 vêm",
         "da diagnose do gênero e de *A. abyssorum*; devem ser revistos quando a espécie for",
         "determinada."),
-  paste("Só *Cenogenus antarctica* e as duas *Ninoe* têm acículas negras; é um bom reforço",
-        "para os dísticos 5 e 6. A cor das acículas de *Lysarete brasiliensis* não é",
-        "conhecida e não entra na chave."),
+  paste("Entre os táxons que passam pelos dísticos 5 e 6, só *Cenogenus antarctica* e as",
+        "duas *Ninoe* têm acículas negras; é um bom reforço para esses dísticos.",
+        "*Lysarete brasiliensis* também tem acículas negras (Purschke et al. 2022), mas sai da",
+        "chave já no dístico 2."),
   paste("A chave foi conferida contra a matriz: cada táxon foi levado pelos dísticos com",
         "os seus estados e chegou ao próprio nome, e nenhum caráter citado em um dístico",
         "contradiz a matriz para os táxons que passam por ele. Nenhum dístico decide por um",
@@ -476,7 +481,7 @@ notas_chave <- data.frame(titulo = c(
 ), stringsAsFactors = FALSE)
 
 # Obras citadas na chave (as mesmas da aba Referências)
-refs_chave <- match(c("CL1995a", "CL1995b", "H1965", "HF1971", "O1990", "O2012"),
+refs_chave <- match(c("CL1995a", "CL1995b", "H1965", "HF1971", "O1990", "O2012", "P2022"),
                     referencias$chave)
 
 # Aparência de folha impressa. --fundo é a cor do papel: o texto de cada
