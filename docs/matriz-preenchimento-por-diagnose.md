@@ -1,7 +1,7 @@
 # Matriz de Lumbrineridae: registro do preenchimento das células vazias
 
-Registro de 16/11/2026. A matriz tinha 37 células vazias; resta uma (cor das acículas
-de *Lysarete brasiliensis*). As 36 foram preenchidas em três etapas: 11 pelas diagnoses
+Registro de 16/11/2026. A matriz tinha 37 células vazias; a última (cor das acículas
+de *Lysarete brasiliensis*) foi preenchida em 02/12/2026 e a matriz não tem mais células vazias. As 36 foram preenchidas em três etapas: 11 pelas diagnoses
 de Carrera-Parra (2006) e de Zanol et al. (2021), 4 pelo guia de Oug (2003, 2012) e 21
 pelas descrições originais e redescrições (Camargo & Lana 1995a, b; Orensanz 1990;
 Hartman 1965). Duas células já preenchidas foram corrigidas. Os dois olhos preenchidos
@@ -123,10 +123,14 @@ Para *Ninoe gayheadia* e *Lumbrineris latreilli* trazem só registros e distribu
 unidentada e lobos posteriores curtos; os ganchos a partir do setígero 7 a 15 (contra 16
 a 32 em Camargo & Lana 1995b) ficam cobertos pelo estado "do setígero 10 em diante".
 
-## Célula que continua vazia (1)
+## Última célula vazia, preenchida em 02/12/2026
 
-*Lysarete brasiliensis*, cor das acículas: Camargo & Lana (1995a) descrevem a
-notoacícula como negra, mas não dão a cor das neuroacículas.
+*Lysarete brasiliensis*, cor das acículas: **negra**. Camargo & Lana (1995a) descrevem a
+notoacícula como negra, mas não dão a cor das neuroacículas. Steiner (2022, p. 35), na
+introdução de Oenonidae do *Handbook of Zoology*, registra que Colbath (1989) apontou
+acículas negras em *Lysarete*, como nos demais Lumbrineridae, entre os argumentos para
+retirar o gênero de Oenonidae. A diagnose do gênero no mesmo volume (Oug et al. 2022,
+p. 27) não cita a cor. A informação vem de citação de segunda mão (Colbath 1989 não foi lido).
 
 ## Glossário
 
@@ -163,9 +167,12 @@ das espécies, e a diferença em relação às diagnoses dos gêneros é variaç
 - Camargo, M.G. & Lana, P.C. (1995b). Lumbrineridae (Polychaeta: Eunicemorpha) da costa sul e sudeste do Brasil. II. Lumbrineris. Iheringia, Série Zoologia 79: 93-120.
 - Carrera-Parra, L.F. (2001). Recognition of *Cenogenus* Chamberlin, 1919 (Polychaeta: Lumbrineridae) based on type material. Proceedings of the Biological Society of Washington 114(3): 720-724.
 - Carrera-Parra, L.F. (2006). Phylogenetic analysis of Lumbrineridae Schmarda, 1861 (Annelida: Polychaeta). Zootaxa 1332: 1-36.
+- Colbath, G.K. (1989). Revision of the family Lysaretidae, and recognition of the family Oenonidae Kinberg, 1865 (Eunicida: Polychaeta). Proceedings of the Biological Society of Washington 102(1): 116-123. (citado por Steiner 2022; não lido)
 - Hartman, O. (1965). Deep-water benthic polychaetous annelids off New England to Bermuda and other North Atlantic areas. Allan Hancock Foundation Occasional Papers 28: 1-378.
 - Hartman, O. & Fauchald, K. (1971). Deep-water benthic polychaetous annelids off New England to Bermuda and other North Atlantic areas. Part II. Allan Hancock Monographs in Marine Biology 6: 1-327.
+- Oug, E., Borisova, P. & Budaeva, N. (2022). 7.12.6 Lumbrineridae Schmarda, 1861. In: Purschke, G., Böggemann, M. & Westheide, W. (eds.), Handbook of Zoology. Annelida, vol. 4: Pleistoannelida, Errantia II. De Gruyter, Berlin, pp. 1-34.
 - Orensanz, J.M. (1990). The eunicemorph polychaete annelids from Antarctic and Subantarctic seas. Antarctic Research Series 52: 1-183.
 - Oug, E. (2003). Lumbrineridae from north east Atlantic waters. NMBAQC.
 - Oug, E. (2012). Guide to identification of Lumbrineridae (Polychaeta) in north east Atlantic waters, versão 3.2. NMBAQC.
+- Steiner, T.M. (2022). 7.12.7 Oenonidae Kinberg, 1865. In: Purschke, G., Böggemann, M. & Westheide, W. (eds.), Handbook of Zoology. Annelida, vol. 4: Pleistoannelida, Errantia II. De Gruyter, Berlin, pp. 35-64.
 - Zanol, J. et al. (2021). The current state of Eunicida (Annelida) systematics and biodiversity. Diversity 13(2): 74.
